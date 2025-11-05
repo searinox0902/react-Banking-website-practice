@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+
+.myCustomClass{
+  @apply bg-red-500;
+}
